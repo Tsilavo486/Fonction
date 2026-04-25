@@ -1,0 +1,30 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+
+float f1(float x) { return 2 * x + 1; }
+float f2(float x) { return 2 * pow(x, 3) + 4 * pow(x, 2) - 1; }
+float f3(float x) { return log(x) + 6; }
+float f4(float x) { return cos(log(x + 1)) - 6; }
+float f5(float x) { return log(x + 1); }
+
+int main(int argc, char *argv[]) {
+    if (argc < 6) {
+        printf("entrez la valeur 5 (x  f1, f2, f3, f4, f5)\n");
+        return 1;
+    }
+
+    float x1 = atof(argv[1]);
+    float x2 = atof(argv[2]);
+    float x3 = atof(argv[3]);
+    float x4 = atof(argv[4]);
+    float x5 = atof(argv[5]);
+
+    printf("f1(%.2f) = %.2f\n", x1, f1(x1));
+    printf("f2(%.2f) = %.2f\n", x2, f2(x2));
+    printf("f3(%.2f) = %.2f\n", x3, f3(x3));
+    printf("f4(%.2f) = %.2f\n", x4, f4(x4));
+    printf("f5(%.2f) = %.2f\n", x5, f5(x5));
+
+    return 0;
+}
